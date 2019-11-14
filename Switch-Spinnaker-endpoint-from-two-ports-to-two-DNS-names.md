@@ -1,6 +1,3 @@
-
-# Switch Spinnaker endpoint from two ports to two DNS names
-
 ## (Re)Install Traefik
 
 ```bash
